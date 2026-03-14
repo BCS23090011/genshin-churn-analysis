@@ -1,7 +1,7 @@
 # 🎮 Player Behaviour Analysis and Churn Prediction — Genshin Impact
 
 **Final Year Project | BCS23090011 | Kelvin Kee Kwong Yew**  
-**Supervisor: Dr. Tanalachimi A/P Ganapathy, UTS**
+**Supervisor: Dr. Tanalachimi A/P Ganapathy**
 
 > A data-driven study combining survey analysis, machine learning, and multi-platform community scraping to understand why Genshin Impact players churn — and what keeps them playing.
 
