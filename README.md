@@ -88,8 +88,10 @@ This project investigates **player churn and retention behaviour** in Genshin Im
 
 - **Top retention driver:** Interest in upcoming characters (SHAP rank #1, Pearson r = 0.53)
 - **Top churn driver:** No time to play — cited by 59% of churned players
-- **Re-engagement lever:** 50% of churned players would return for more free Primogems / generous anniversary rewards
-- **Permanently lost:** 23% of churned players — nothing will bring them back
+- **Re-engagement lever:** 40.9% of churned players (18/44) cited generous rewards or free pulls as their top return condition
+- **Permanently lost**: 36.4% of churned players (n=16) — unlikely to return regardless of changes
+- **Watching & Waiting**: 56.8% of churned players (n=25) — still following the game, potentially recoverable
+- **Passively Churned**: 6.8% (n=3)
 - **Biggest competitor:** Wuthering Waves is the #1 destination for churned players
 
 ---
